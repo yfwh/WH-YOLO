@@ -1,0 +1,22 @@
+path: ../datasets
+train: train\images  
+val: val\images  
+test: test\images 
+
+nc: 11
+
+# class names
+names: [
+"garbage bag",
+"bike",
+"block",
+"box",
+"board",
+"barricade",
+"rebar",
+"rock",
+"rope",
+"trunk",
+"tyre",
+]
+
